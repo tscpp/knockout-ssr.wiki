@@ -1,3 +1,8 @@
+## Getting Started
+
+1. [Installation ›](https://github.com/tscpp/knockout-ssr/wiki/Installation)
+2. [Integration ›](https://github.com/tscpp/knockout-ssr/wiki/Integrating-Server%E2%80%90side-Rendering)
+
 ## Introduction
 
 `knockout-ssr` is a tool designed to enhance Knockout v3 applications by enabling server-side rendering (SSR) and Static Site Generation (SSG). It integrates easily into any build process and allows for gradual implementation without requiring a complete overhaul of your existing application.
@@ -11,10 +16,3 @@ While Knockout remains a simple yet powerful tool, it lags behind modern framewo
 The library parses HTML documents to identify Knockout-specific binding attributes and virtual elements. It then server-renders these bindings by executing the binding values as JavaScript, utilizing the corresponding viewmodel.
 
 Leveraging Knockout's MVVM pattern, which relies on underlying data models, `knockout-ssr` allows for the creation of isomorphic viewmodels operative on both server and client sides, or distinct server-side viewmodels. Client-side, you can use `applyBindings` as usual for correct view hydration. For enhanced performance, consider asynchronously executing `applyBindings` to reduce JavaScript blocking and improve page load times.
-
-## Getting Started
-
-1. [Installation ›](https://github.com/tscpp/knockout-ssr/wiki/Installation)
-2. [Integration ›](https://github.com/tscpp/knockout-ssr/wiki/Integrating-Server%E2%80%90side-Rendering)
-
-
