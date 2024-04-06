@@ -10,7 +10,7 @@ Here you can see a list of implemented (supported) and planned standard knockout
 | `css`                               | ✅ Completed                 |
 | `enable`/`disable`                  | ✅ Completed                 |
 | `event`                             | ❌ Not supported<sup>1</sup> |
-| `foreach`                           | 🚧 Planned                   |
+| `foreach`                           | ✅ Completed                 |
 | `hasFocus`                          | ❌ Not supported             |
 | `html`                              | ✅ Completed                 |
 | `if`/`ifnot`                        | ✅ Completed                 |
@@ -25,7 +25,7 @@ Here you can see a list of implemented (supported) and planned standard knockout
 | `value`                             | ✅ Completed                 |
 | `visible`/`hidden`                  | ✅ Completed                 |
 | `with`/`using`                      | ✅ Completed                 |
-| Handlebars `{{...}}` (non-standard) | 🚧 Planned<sup>5</sup>       |
+| Handlebars `{{...}}` (non-standard) | 🚧 Planned                   |
 
 <em>
 
@@ -33,6 +33,5 @@ Here you can see a list of implemented (supported) and planned standard knockout
 2. Components are hard to server-side render as it would require the renderer to know the markup of each component, and much additional work. Not planned to be implemented as of now.
 3. The "template" binding is planned to be partially implemented where it can render templates in the same file. Referencing other templates is not planned as of now.
 4. The "unqiueName" binding modifies the view model, which is not possible in ssr.
-5. May take some time to implement.
 
 </em>
